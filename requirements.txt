@@ -1,0 +1,34 @@
+# Car Price Prediction API - core dependencies
+
+# FastAPI application and ASGI server
+fastapi
+uvicorn[standard]
+
+# Machine learning and data processing
+scikit-learn
+pandas
+numpy
+joblib
+
+# Authentication and security
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt<4.1
+
+# Redis caching
+redis
+
+# Monitoring / Prometheus metrics
+prometheus-client
+
+# Configuration and environment variables
+python-dotenv
+pydantic-settings
+
+# SQL database support (keep if your project uses SQLAlchemy)
+sqlalchemy
+psycopg2-binary
+
+# Testing
+pytest
+httpx
