@@ -15,10 +15,10 @@ services:
       - backend
 
   redis:
-  image: redis:alpine
-  container_name: redis1
-  networks:
-    - backend
+    image: redis:alpine
+    container_name: redis1
+    networks:
+      - backend
 
   prometheus:
     image: prom/prometheus:latest
