@@ -12,7 +12,7 @@ app.add_middleware(LoggingMiddleaware)
 
 # Link endpoints
 app.include_router(auth_routes.router, tags=['auth'])
-app.include_router(predict_route, tags=['Prediction'])
+app.include_router(predict_route.router, tags=['Prediction'])
 
 # monitoring using Promethus
 Instrumentator().instrument(app).expose(app)
