@@ -20,6 +20,7 @@ redis
 
 # Monitoring / Prometheus metrics
 prometheus-client
+prometheus-fastapi-instrumentator
 
 # Configuration and environment variables
 python-dotenv
