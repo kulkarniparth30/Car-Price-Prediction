@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: fastapi-car-price-api
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    envVars:
+      - key: MODEL_PATH
+        value: app/models/model.joblib
+
+      - key: API_KEY
+        sync: false
+
+      - key: JWT_SECRET_KEY
+        sync: false
+
+      - key: REDIS_URL
+        sync: false
